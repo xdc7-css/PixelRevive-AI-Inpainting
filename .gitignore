@@ -45,9 +45,10 @@ yarn-error.log*
 *.onnx
 *.safetensors
 *.ckpt
-models/
-hub/
-checkpoints/
+/models/
+/hub/
+/checkpoints/
+!iopaint/model/anytext/ldm/models/
 
 # Local Caches & Temp Directories
 tmp/

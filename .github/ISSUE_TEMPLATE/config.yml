@@ -1,4 +1,5 @@
+blank_issues_enabled: true
 contact_links:
-  - name: Blank issue
-    url: https://github.com/Sanster/lama-cleaner/issues/new
-    about: Other
+  - name: Project Repository
+    url: https://github.com/xdc7-css/PixelRevive-AI-Inpainting
+    about: Browse source code, architecture, and academic documentation for PixelRevive.
